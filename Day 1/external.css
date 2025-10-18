@@ -1,0 +1,10 @@
+@import url("./external1.css");
+
+#demo{
+    text-align: center;
+    color: aliceblue;
+    background-color: black;
+    text-decoration: underline;
+    text-decoration-color: red  ;
+    border: 5px solid;
+}

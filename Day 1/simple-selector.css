@@ -1,0 +1,47 @@
+
+
+/* body{
+    font-family: 'Courier New', Courier, monospace; */
+    /* background-color: crimson;
+} */
+
+*{
+    /* font-family: 'Courier New', Courier, monospace; */
+    background-color: crimson;
+    color: white;
+}
+
+/* id selector */
+#demo{
+        background-color: red;
+}
+
+#demo1{
+        background-color: yellow;
+}
+
+#demo2{
+    background-color: blue;
+    text-align: center;
+}
+
+/* class selctor */
+.demo3{
+    background-color: green;
+    text-decoration: underline;
+}
+
+.demo4{
+    text-align: center;
+}
+
+/* element selector */
+/* h1{
+    font-family: 'Courier New', Courier, monospace;
+} */
+
+/* grouping selector */
+
+#demo , .demo3 , p{
+     text-decoration: line-through;
+}
