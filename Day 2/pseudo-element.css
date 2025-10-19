@@ -1,0 +1,32 @@
+h1::first-letter{
+    font-size: 50px;
+    color: red;
+}
+
+p::first-line{
+    background-color: #000;
+    color: #fff;
+}
+
+h3::before{
+    /* content: "excelr "; */
+    content: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Dme-LxhjWRAJ3vL5rubbXhKv-Pn-3CWVJg&s");
+}
+
+h3::after{
+    content: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5Dme-LxhjWRAJ3vL5rubbXhKv-Pn-3CWVJg&s");
+}
+
+li::marker{
+    /* color: blue; */
+    content: "😊";
+}
+
+li+li::marker{
+    content: "😒";
+}
+
+h2::selection{
+    background-color: yellow;
+    color: blue;
+}

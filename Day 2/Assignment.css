@@ -1,0 +1,42 @@
+ol>li{
+    background-color: yellow;
+}
+ol>li+li{
+    background-color: crimson;
+}
+ol>li>ol>li{
+    background-color: red;
+}
+ol>li>ol>li+li{
+    background-color: blue;
+}
+ol>li>ol>li+li+li{
+    background-color: green;
+}
+ol>li>ol>li+li>ul>li{
+    background-color: crimson;
+}
+ol>li>ol>li+li>ul>li+li{
+    background-color: red;
+}
+ol>li+li>ul>li{
+    background-color: yellow;
+}
+ol>li+li>ul>li+li{
+    background-color: blue;
+}
+ol>li+li>ul>li>ol>li{
+    background-color: green;
+}
+ol>li+li>ul>li>ol>li+li{
+    background-color: blue;
+}
+ol>li+li>ul>li>ol>li+li+li{
+    background-color: crimson;
+}
+ol>li+li>ul>li>ol>li+li>ol>li{
+    background-color: yellow;
+}
+ol>li+li>ul>li>ol>li+li>ol>li+li{
+    background-color: red;
+}

@@ -1,0 +1,53 @@
+/* descendent selector */
+
+/* 
+div h1{
+    background-color: red;
+} */
+
+
+
+/* child selector */
+/* div > h1{
+    background-color: yellow;
+} */
+
+/* div > span > h1{
+    background-color: yellow;
+} */
+
+/* span > h1{
+    background-color:  yellow;
+} */
+
+
+
+/* adjascent sibling */
+
+/* div + h1{
+    background-color:  crimson;
+}
+
+div + h1 + h1{
+    background-color: coral;
+} */
+
+ol > li{
+     background-color: blue;
+}
+
+ol > li + li{
+    background-color: green;
+}
+
+ol > li + li + li{
+    background-color: red;
+}
+
+
+
+
+/* general sibling */
+div ~ h1{
+    background-color: brown;
+}
