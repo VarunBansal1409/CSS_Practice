@@ -1,3 +1,2 @@
-# FrontEnd_Practice
-"This repository serves as a comprehensive collection of all the front-end development concepts, resources, and projects I have studied and learned from during my learning journey.
- It includes everything from the basics to more advanced topics, showcasing my progress and understanding of front-end technologies."
+# css_Practice
+"This repository serves as a comprehensive collection of all the CSS concepts, resources, and examples I have studied and learned from during my learning journey. It covers everything from basic properties and structure to more advanced CSS features, showcasing my understanding and progress in designing and styling web content using CSS."
