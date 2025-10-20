@@ -1,0 +1,31 @@
+#demo1 , #demo2 , #demo3 , #demo4 {
+    border: 2px solid;
+    height: 200px;
+    width: 200px;
+}
+
+#demo1{
+    background-color: aqua;
+    position: absolute;
+    z-index: 4;
+}
+#demo2{
+    background-color: black;
+    position: absolute;
+    left: 50px;
+    top: 50px;
+    z-index: 8;
+}
+#demo3{
+    background-color: blueviolet;
+    position: absolute;
+    left: 100px;
+    top: 100px;
+    z-index: 6;
+}
+#demo4{
+    background-color: yellow;
+    position: absolute;
+    left: 150px;
+    top: 150px;
+}

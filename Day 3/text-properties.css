@@ -1,0 +1,49 @@
+
+body{
+        /* overflow-x: hidden; */
+        overflow-x: visible;
+}
+
+h1{
+    color: crimson;
+    /* text-align: left; */
+    /* text-align: center; */
+    text-align: right;
+    width: 10000px;
+}
+p{
+    /* text-transform: capitalize; */
+    /* text-transform: uppercase; */
+    /* text-transform: lowercase; */
+
+    /* text-decoration: line-through;
+    text-decoration: overline;
+    text-decoration: underline; */
+
+    /* text-shadow: 5px 5px 3px aqua; */
+
+    /* letter-spacing: 10px; */
+    /* word-spacing: 10px ; */
+    /* line-height: 10px; */
+
+    /* text-indent: 100px; */
+
+    /* text-decoration: double; */
+    text-decoration-line: underline;
+
+    /* text-emphasis: "~"; */
+}
+
+h2{
+    border: 3px solid;
+    height: 111px;
+    width: 111px;
+    resize: both;
+    /* resize: horizontal; */
+    /* resize: vertical; */
+    overflow: hidden;
+    /* overflow: visible; */
+    /* overflow: scroll; */
+    text-wrap: nowrap;
+    text-overflow: ellipsis;
+}
