@@ -1,0 +1,68 @@
+
+/* dynamic */
+
+/* a:link{
+    background-color: yellow;
+    color: brown;
+}
+
+a:active{
+    background-color: #000;
+    color: #fff;
+}
+
+a:visited{
+    background-color: green;
+    color: yellow;
+}
+
+input:checked{
+    height: 50px;
+    width: 50px;
+    accent-color: red;
+}
+
+input[type="checkbox"]:checked{
+    accent-color: yellow;
+}
+
+input[type="text"]:focus{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+}
+
+div{
+    border: 2px solid;
+    height: 100px;
+    width: 100px;
+}
+
+div:hover{
+    background-color: crimson;
+    transform: rotate(7770deg);
+    transition-duration: 5s;
+    border-radius: 100%
+}
+ */
+
+
+/* structural */
+
+/* h1:first-child{
+    background-color: aquamarine;
+}
+
+h1:last-child{
+    background-color: blueviolet;
+}
+h1:nth-child(3){
+    background-color: aqua;
+} */
+
+h1:first-of-type{
+    background-color: yellow;
+}
+h1:last-of-type{
+    background-color: violet;
+}

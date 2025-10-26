@@ -1,0 +1,255 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Open Sans, Arial, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue;;
+}
+
+#nav{
+    /* border: 2px solid; */
+    height: 520px;
+}
+
+#bg{
+    background-image: url("https://cdn.pixabay.com/index/2025/07/17/13-49-05-69_1920x550.jpg");
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 520px;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    z-index: -2;
+    border: none;
+}
+
+#backg{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 520px;
+    /* background-image: url(https://i.redd.it/k1ac1xpb31wy.png); */
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    background-color: rgba(25,27,38,.64);
+    border: none;
+}
+
+#nav>#sub-nav{
+    /* border: 2px solid blue; */
+    width: 96%;
+    margin: auto;
+    height: 70px;
+}
+#nav #sub-nav div svg{
+    /* border: 2px solid red; */
+    height: 32px;
+    width: 116.36px;
+    position: absolute;
+    top: 14px;
+    left: 30px;
+    color: #fff;
+}
+
+#nav #sub-nav div + div{
+    /* border: 2px solid  rebeccapurple; */
+    width: auto;
+    position: absolute;
+    right: 35px;
+    height: 70px;
+    padding-top: 10px;
+    word-spacing: 10px;
+    /* background-color: rgba(255,255,255,.88); */
+}
+
+#nav #sub-nav div > button{
+    font-size: 14px;
+    color: rgba(255,255,255,.88);
+    height: 40px;
+    width: 103px;
+    font-weight: 700;
+    background-color: #ffffff00;
+    border: none;
+}
+
+#nav #sub-nav div > button+button{
+    font-size: 14px;
+    height: 40px;
+    width: 73px;
+}
+
+#nav #sub-nav div > button+button+button{
+    width: 60px;
+    border-radius: 100px;
+    border: 0.01px solid #fff;
+}
+
+#nav #sub-nav div > button+button+button+button{
+    width: 100px;
+    background-color: #00AB6B;
+    border: none;
+}
+
+
+#content{
+    color: #fff;
+}
+
+h1{
+    text-align: center;
+    position: relative;
+    top: 80px;
+}
+
+h1+div{
+    /* border: 2px solid green; */
+    position: relative;
+    top: 90px;
+    left: 420px;
+    width: 700px;
+    height: 40px;
+    display: flex;
+}
+
+#but1{
+    font-size: 14px;
+    background-color: #fff;
+    color: black;
+    border-radius: 100px;
+    border: none;
+    height: 40px;
+    width: 83px;
+    font-weight: 500;
+}
+
+#but2,#but3,#but4,#but5,#but6,#but7,#but8{
+    background-color: #ffffff00;
+    color: rgba(255, 255, 255, .88);
+    font-size: 14px;
+    border-radius: 100px;
+    border: none;
+    height: 40px;
+    font-weight: 600;
+    width: 80px;
+}
+
+#but3{
+    width: 113px;
+}
+
+#but4{
+    width: 83px;
+}
+
+#but5{
+    width: 77px;
+}
+
+#but6{
+    width: 72px;
+}
+
+#but7{
+    width: 124px;
+}
+
+#but8{
+    width: 61px;
+}
+
+input{
+    height: 56px;
+    width: 920px;
+    border-radius: 100px;
+    position: absolute;
+    top: 270px;
+    left: 310px;
+    background-color: rgba(130, 122, 122, 0.847);
+    border: none;
+    color: rgba(255, 255, 255, .88);
+
+}
+
+input::placeholder{
+    color: rgba(255, 255, 255, .88);
+    padding-left: 40px;
+    font-size: 14px;
+    font-weight: 500;
+    padding-top: auto;
+    padding-bottom: auto;
+}
+
+span{
+    position: absolute;
+    top: 350px;
+    left: 360px;
+    word-spacing: 5px;
+}
+
+span>button{
+    background-color: rgba(130, 122, 122, 0.847);
+    border: none;
+    color: rgba(255, 255, 255, .88);
+    font-size: 14px;
+    font-weight: 500;
+    border-radius: 7px;
+    height: 32px;
+    width: 60px;
+}
+
+span>button+button{
+    width: 52px;
+}
+span>button+button+button{
+    width: 38px;
+}
+span>button+button+button+button{
+    width: 81px;
+}
+span>button+button+button+button+button{
+    width: 56px;
+}
+span>button+button+button+button+button+button{
+    width: 55px;
+}
+span>button+button+button+button+button+button+button{
+    width: 64px;
+}
+span>button+button+button+button+button+button+button+button{
+    width: 134px;
+}
+span>button+button+button+button+button+button+button+button+button{
+    width: 36px;
+}
+span>button+button+button+button+button+button+button+button+button+button{
+    width: 58px;
+}
+span>button+button+button+button+button+button+button+button+button+button+button{
+    width: 41px;
+}
+span>button+button+button+button+button+button+button+button+button+button+button+button{
+    width: 46px;
+}
+
+
+#para1{
+    font-size: 12px;
+    color: rgba(255, 255, 255, .88);
+    position: absolute;
+    top: 480px;
+    left: 30px;
+}
+
+#para2{
+    font-size: 12px;
+    color: rgba(255, 255, 255, .88);
+    position: absolute;
+    top: 480px;
+    right: 30px;
+}

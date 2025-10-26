@@ -1,0 +1,47 @@
+h1{
+    border: 2px solid;
+    height: 150px;
+    width: 150px;
+    text-align: center;
+    background-color: aqua;
+    /* margin: 300px; */
+
+
+    /* transition: height 5s, width 5s; */
+    /* transition-duration: 3s; */
+    /* transition-delay: 1s; */
+    /* transition-property: height, width; */
+
+    /* transition-timing-function: linear; */
+    /* transition-timing-function: ease; */
+    /* transition-timing-function: ease-in; */
+    /* transition-timing-function: ease-out; */
+    /* transition-timing-function: ease-in-out; */
+
+}
+
+h1:hover{
+    background-color: orangered;
+    cursor: default;
+    /* height: 300px; */
+    width: 500px;   
+
+    /* transform: translate(100px, 100px); */
+    /* transform: translateX(100px); */
+    /* transform: translateY(100px); */
+    /* transform: translateX(-100px); */
+    /* transform: translateY(-100px); */
+
+    /* transform: rotate(107deg); */
+    /* transform: rotate(-107deg); */
+
+    /* transform: scale(2, 4); */
+    /* transform: scaleX(2); */
+    /* transform: scaley(3); */
+
+    /* transform: skew(10deg, 20deg); */
+    /* transform: skewx(21deg); */
+    /* transform: skewY(19deg); */
+    /* transform: skewx(-21deg); */
+    /* transform: skewY(-19deg); */
+}
